@@ -14,6 +14,7 @@ speech recognition
 -open source resources: CMU Sphinx
 
 ![](https://cloud.githubusercontent.com/assets/10191088/13126892/8049e95e-d59a-11e5-8c4e-e359ac28a3bb.PNG)
+
 Use the voice command to start the game, and have conversation with other avatars in game.
 Through research, we found that when the player used several keys the same time to trigger the decisive strike, it could be interesting to trigger the skill by voice command.
 
