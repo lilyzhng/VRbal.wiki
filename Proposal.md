@@ -1,7 +1,10 @@
-Proposal# 
 **Type of work**: Virtual Reality
+
 **Hardware required**: Odroid, Emmc Module, USB Wifi Dongle, Battery Pack, Oculus Rift Kit, Headset.
-**Summary**: We are currently working on a Virtual Reality Installation, which will enable the User to play the Virtual Reality game with voice command. Additionally, our group is also planning to mount the oculus rift to the single board processor, odroid, which will enable the game experience to be wireless.
+
+**Summary**: We are currently working on a Virtual Reality Installation, which will enable the User to play the Virtual 
+Reality game with voice command. Additionally, our group is also planning to mount the oculus rift to the single board processor, odroid, which will enable the game experience to be wireless.
+
 **System Architecture**:
 ![](https://cloud.githubusercontent.com/assets/10191088/13126873/61e65cb8-d59a-11e5-816f-e0ecbb6307be.PNG)
 
